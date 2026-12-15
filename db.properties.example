@@ -1,0 +1,4 @@
+# Sao chép tệp này thành db.properties rồi sửa tài khoản, mật khẩu cho đúng SQL Server trên máy
+db.url=jdbc:sqlserver://localhost:1433;databaseName=QLSV_DaoTao;encrypt=true;trustServerCertificate=true
+db.user=ten_dang_nhap_sql
+db.password=mat_khau_sql
